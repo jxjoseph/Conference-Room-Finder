@@ -28,125 +28,56 @@
       height: 64px;
       box-shadow: 0 2px 12px rgba(0,0,0,0.18);
     }
+    .navbar-left { display: flex; align-items: center; gap: 14px; }
+    .nee-logo img { height: 36px; object-fit: contain; display: block; }
+    .fallback .nextera { font-size: 1.05rem; font-weight: 800; color: #fff; letter-spacing: .03em; }
+    .fallback .energy  { font-size: 0.7rem; font-weight: 500; color: #73B843; letter-spacing: .12em; text-transform: uppercase; }
+    .navbar-divider { width: 1px; height: 32px; background: rgba(255,255,255,0.25); margin: 0 16px; }
+    .navbar-title { font-size: 0.9rem; color: rgba(255,255,255,0.85); font-weight: 500; letter-spacing: .02em; }
+    .navbar-right { font-size: 0.75rem; color: rgba(255,255,255,0.55); }
 
-    .navbar-left {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-    }
-
-    .nee-logo img {
-      height: 36px;
-      object-fit: contain;
-      display: block;
-    }
-
-    .fallback .nextera {
-      font-size: 1.05rem; font-weight: 800;
-      color: #fff; letter-spacing: .03em;
-    }
-    .fallback .energy {
-      font-size: 0.7rem; font-weight: 500;
-      color: #73B843; letter-spacing: .12em;
-      text-transform: uppercase;
-    }
-
-    .navbar-divider {
-      width: 1px; height: 32px;
-      background: rgba(255,255,255,0.25);
-      margin: 0 16px;
-    }
-
-    .navbar-title {
-      font-size: 0.9rem;
-      color: rgba(255,255,255,0.85);
-      font-weight: 500;
-      letter-spacing: .02em;
-    }
-
-    .navbar-right {
-      font-size: 0.75rem;
-      color: rgba(255,255,255,0.55);
-    }
-
-    .accent-bar {
-      width: 100%;
-      height: 4px;
-      background: linear-gradient(90deg, #73B843 0%, #008AC0 100%);
-    }
+    .accent-bar { width: 100%; height: 4px; background: linear-gradient(90deg, #73B843 0%, #008AC0 100%); }
 
     .card {
       background: #fff;
       border-radius: 14px;
       box-shadow: 0 6px 28px rgba(0,0,0,0.10);
       padding: 36px 32px 32px;
-      width: 100%;
-      max-width: 680px;
+      width: 100%; max-width: 680px;
       margin-top: 36px;
     }
-
-    .card-header {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 6px;
-    }
-
+    .card-header { display: flex; align-items: center; gap: 12px; margin-bottom: 6px; }
     .card-header-icon {
       width: 44px; height: 44px;
       background: linear-gradient(135deg, #008AC0, #73B843);
       border-radius: 10px;
-      display: flex; align-items: center;
-      justify-content: center;
-      font-size: 1.4rem;
-      flex-shrink: 0;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.4rem; flex-shrink: 0;
     }
-
-    .card-header h1 {
-      font-size: 1.4rem;
-      color: #008AC0;
-      font-weight: 800;
-    }
-
-    .card-header p {
-      font-size: 0.82rem;
-      color: #7E858B;
-      margin-top: 2px;
-    }
+    .card-header h1 { font-size: 1.4rem; color: #008AC0; font-weight: 800; }
+    .card-header p  { font-size: 0.82rem; color: #7E858B; margin-top: 2px; }
 
     .form-group { margin-bottom: 18px; }
-
     label {
-      display: block;
-      font-size: 0.78rem;
-      font-weight: 700;
-      color: #7E858B;
-      text-transform: uppercase;
-      letter-spacing: .05em;
-      margin-bottom: 6px;
+      display: block; font-size: 0.78rem; font-weight: 700;
+      color: #7E858B; text-transform: uppercase;
+      letter-spacing: .05em; margin-bottom: 6px;
     }
 
     select, input[type="text"], input[type="number"] {
-      width: 100%;
-      padding: 10px 13px;
-      border: 1.5px solid #d1d5db;
-      border-radius: 8px;
-      font-size: 0.95rem;
-      color: #111827;
+      width: 100%; padding: 10px 13px;
+      border: 1.5px solid #d1d5db; border-radius: 8px;
+      font-size: 0.95rem; color: #111827;
       background: #f9fafb;
       transition: border-color .2s, background .2s;
       appearance: none;
     }
     select {
       background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%237E858B' d='M1 1l5 5 5-5'/%3E%3C/svg%3E");
-      background-repeat: no-repeat;
-      background-position: right 12px center;
-      padding-right: 32px;
+      background-repeat: no-repeat; background-position: right 12px center; padding-right: 32px;
     }
     select:focus, input:focus {
-      outline: none;
-      border-color: #008AC0;
-      background: #fff;
+      outline: none; border-color: #008AC0; background: #fff;
       box-shadow: 0 0 0 3px rgba(0,138,192,0.12);
     }
     select:disabled { opacity: 0.5; cursor: not-allowed; }
@@ -159,72 +90,90 @@
     }
 
     #loadingBar {
-      display: none;
-      align-items: center;
-      gap: 10px;
-      padding: 10px 14px;
-      background: #eef7e8;
-      border: 1.5px solid #b8dda0;
-      border-radius: 8px;
-      font-size: 0.85rem;
-      color: #3a6e1f;
-      margin-bottom: 18px;
+      display: none; align-items: center; gap: 10px;
+      padding: 10px 14px; background: #eef7e8;
+      border: 1.5px solid #b8dda0; border-radius: 8px;
+      font-size: 0.85rem; color: #3a6e1f; margin-bottom: 18px;
     }
     .spinner {
       width: 16px; height: 16px;
-      border: 2px solid #b8dda0;
-      border-top-color: #73B843;
-      border-radius: 50%;
-      animation: spin .7s linear infinite;
-      flex-shrink: 0;
+      border: 2px solid #b8dda0; border-top-color: #73B843;
+      border-radius: 50%; animation: spin .7s linear infinite; flex-shrink: 0;
     }
     @keyframes spin { to { transform: rotate(360deg); } }
 
     .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
     .chip {
       display: flex; align-items: center; gap: 5px;
-      padding: 5px 11px;
-      border: 1.5px solid #d1d5db;
-      border-radius: 99px;
-      font-size: 0.8rem; font-weight: 600;
-      color: #7E858B; cursor: pointer;
-      user-select: none;
-      transition: all .15s;
-      background: #f3f4f6;
+      padding: 5px 11px; border: 1.5px solid #d1d5db;
+      border-radius: 99px; font-size: 0.8rem; font-weight: 600;
+      color: #7E858B; cursor: pointer; user-select: none;
+      transition: all .15s; background: #f3f4f6;
     }
     .chip input[type="checkbox"] { display: none; }
     .chip.active { background: #008AC0; color: #fff; border-color: #008AC0; }
 
+    .duration-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+    .dur-chip {
+      padding: 6px 14px; border: 1.5px solid #d1d5db;
+      border-radius: 99px; font-size: 0.82rem; font-weight: 700;
+      color: #7E858B; cursor: pointer; user-select: none;
+      transition: all .15s; background: #f3f4f6;
+    }
+    .dur-chip:hover { border-color: #73B843; color: #3a6e1f; }
+    .dur-chip.active { background: #73B843; color: #fff; border-color: #73B843; box-shadow: 0 2px 8px rgba(115,184,67,0.30); }
+
+    /* ── Recently Searched ── */
+    #recentSection {
+      margin-bottom: 18px;
+      display: none;
+    }
+    .recent-label {
+      font-size: 0.78rem; font-weight: 700; color: #7E858B;
+      text-transform: uppercase; letter-spacing: .05em;
+      margin-bottom: 8px; display: flex;
+      align-items: center; justify-content: space-between;
+    }
+    .recent-clear {
+      font-size: 0.72rem; font-weight: 600;
+      color: #7E858B; cursor: pointer;
+      text-transform: none; letter-spacing: 0;
+      background: none; border: none; padding: 0;
+      transition: color .15s;
+    }
+    .recent-clear:hover { color: #991b1b; }
+    .recent-list { display: flex; flex-direction: column; gap: 6px; }
+    .recent-item {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 8px 12px;
+      background: #f9fafb; border: 1.5px solid #e5e7eb;
+      border-radius: 8px; cursor: pointer;
+      transition: all .15s; gap: 8px;
+    }
+    .recent-item:hover { border-color: #008AC0; background: #eef7fb; }
+    .recent-item-text { font-size: 0.82rem; color: #374151; font-weight: 500; flex: 1; }
+    .recent-item-meta { font-size: 0.72rem; color: #7E858B; white-space: nowrap; }
+    .recent-item-restore {
+      font-size: 0.72rem; font-weight: 700;
+      color: #008AC0; white-space: nowrap;
+      flex-shrink: 0;
+    }
+
     .btn-row {
-      display: grid;
-      grid-template-columns: 1fr auto;
-      gap: 10px;
-      margin-top: 6px;
-      align-items: stretch;
+      display: grid; grid-template-columns: 1fr auto;
+      gap: 10px; margin-top: 6px; align-items: stretch;
     }
-    @media (max-width: 480px) {
-      .btn-row { grid-template-columns: 1fr; }
-    }
+    @media (max-width: 480px) { .btn-row { grid-template-columns: 1fr; } }
 
     .btn {
       padding: 13px;
       background: linear-gradient(90deg, #008AC0 0%, #006d99 100%);
-      color: #fff;
-      border: none; border-radius: 9px;
-      font-size: 1rem; font-weight: 700;
-      cursor: pointer;
-      transition: all .2s;
-      letter-spacing: .02em;
-      position: relative;
-      overflow: hidden;
+      color: #fff; border: none; border-radius: 9px;
+      font-size: 1rem; font-weight: 700; cursor: pointer;
+      transition: all .2s; letter-spacing: .02em;
+      position: relative; overflow: hidden;
     }
-    .btn::after {
-      content: '';
-      position: absolute;
-      bottom: 0; left: 0;
-      width: 100%; height: 3px;
-      background: #73B843;
-    }
+    .btn::after { content: ''; position: absolute; bottom: 0; left: 0; width: 100%; height: 3px; background: #73B843; }
     .btn:hover { background: linear-gradient(90deg, #73B843 0%, #5a9433 100%); }
     .btn:hover::after { background: #008AC0; }
     .btn:active { transform: scale(.98); }
@@ -232,15 +181,10 @@
     .btn:disabled::after { display: none; }
 
     .btn-reset {
-      padding: 13px 18px;
-      background: #f3f4f6;
-      color: #7E858B;
-      border: 1.5px solid #d1d5db;
-      border-radius: 9px;
-      font-size: 0.9rem; font-weight: 700;
-      cursor: pointer;
-      transition: all .2s;
-      white-space: nowrap;
+      padding: 13px 18px; background: #f3f4f6; color: #7E858B;
+      border: 1.5px solid #d1d5db; border-radius: 9px;
+      font-size: 0.9rem; font-weight: 700; cursor: pointer;
+      transition: all .2s; white-space: nowrap;
     }
     .btn-reset:hover { background: #e5e7eb; color: #374151; }
 
@@ -249,12 +193,10 @@
     #resultsHeader {
       font-size: 0.82rem; font-weight: 700;
       text-transform: uppercase; letter-spacing: .05em;
-      color: #7E858B; margin-bottom: 12px;
-      display: none;
+      color: #7E858B; margin-bottom: 12px; display: none;
     }
     #countBadge {
-      display: inline-block;
-      background: #73B843; color: #fff;
+      display: inline-block; background: #73B843; color: #fff;
       font-size: 0.75rem; font-weight: 700;
       padding: 2px 9px; border-radius: 99px;
       margin-left: 8px; vertical-align: middle;
@@ -268,43 +210,25 @@
     }
 
     #results li {
-      border: 1.5px solid #e5e7eb;
-      border-radius: 10px;
-      padding: 14px 16px;
-      background: #f9fafb;
-      transition: box-shadow .15s;
-      animation: fadeSlideIn .25s ease both;
+      border: 1.5px solid #e5e7eb; border-radius: 10px;
+      padding: 14px 16px; background: #f9fafb;
+      transition: box-shadow .15s; animation: fadeSlideIn .25s ease both;
     }
     #results li:nth-child(1) { animation-delay: .03s; }
     #results li:nth-child(2) { animation-delay: .07s; }
     #results li:nth-child(3) { animation-delay: .11s; }
     #results li:nth-child(4) { animation-delay: .15s; }
     #results li:nth-child(5) { animation-delay: .19s; }
-
     #results li:hover { box-shadow: 0 3px 12px rgba(0,0,0,0.08); }
-    #results li.best {
-      border-color: #73B843;
-      background: #f4fbee;
-      box-shadow: 0 0 0 3px rgba(115,184,67,.15);
-    }
+    #results li.best { border-color: #73B843; background: #f4fbee; box-shadow: 0 0 0 3px rgba(115,184,67,.15); }
 
-    .result-top {
-      display: flex; justify-content: space-between;
-      align-items: flex-start; gap: 8px;
-    }
+    .result-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
     .result-name { font-size: 1rem; font-weight: 700; color: #008AC0; }
     .result-sub  { font-size: 0.8rem; color: #7E858B; margin-top: 2px; }
-    .result-why  {
-      font-size: 0.78rem; color: #5a9433;
-      font-weight: 600; margin-top: 4px;
-    }
+    .result-why  { font-size: 0.78rem; color: #5a9433; font-weight: 600; margin-top: 4px; }
 
     .badges { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 8px; }
-    .badge {
-      font-size: 0.72rem; font-weight: 600;
-      padding: 2px 9px; border-radius: 99px;
-      white-space: nowrap;
-    }
+    .badge { font-size: 0.72rem; font-weight: 600; padding: 2px 9px; border-radius: 99px; white-space: nowrap; }
     .badge.rank            { background: #008AC0; color: #fff; }
     .badge.rank.best-badge { background: #73B843; color: #fff; }
     .badge.cap             { background: #eef7e8; color: #3a6e1f; }
@@ -317,62 +241,32 @@
     .result-notes {
       font-size: 0.78rem; color: #7E858B;
       margin-top: 8px; line-height: 1.5;
-      border-top: 1px solid #e5e7eb;
-      padding-top: 7px;
+      border-top: 1px solid #e5e7eb; padding-top: 7px;
     }
+    .result-actions { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; align-items: center; }
 
-    .result-actions {
-      display: flex;
-      gap: 8px;
-      margin-top: 10px;
-      flex-wrap: wrap;
-    }
-
-    /* Book It button — prominent green */
     .btn-book {
-      padding: 8px 20px;
-      border-radius: 8px;
-      font-size: 0.88rem;
-      font-weight: 700;
-      cursor: pointer;
-      border: none;
-      transition: all .18s;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: #73B843;
-      color: #fff;
-      box-shadow: 0 2px 8px rgba(115,184,67,0.35);
-      letter-spacing: .02em;
+      padding: 8px 20px; border-radius: 8px;
+      font-size: 0.88rem; font-weight: 700; cursor: pointer;
+      border: none; transition: all .18s; text-decoration: none;
+      display: inline-flex; align-items: center; gap: 6px;
+      background: #73B843; color: #fff;
+      box-shadow: 0 2px 8px rgba(115,184,67,0.35); letter-spacing: .02em;
     }
-    .btn-book:hover {
-      background: #5a9433;
-      box-shadow: 0 4px 14px rgba(115,184,67,0.45);
-      transform: translateY(-1px);
-    }
+    .btn-book:hover { background: #5a9433; box-shadow: 0 4px 14px rgba(115,184,67,0.45); transform: translateY(-1px); }
     .btn-book:active { transform: scale(.97); }
 
+    .book-hint { font-size: 0.72rem; color: #7E858B; font-style: italic; }
+
     #showMoreBtn {
-      display: none;
-      width: 100%;
-      margin-top: 10px;
-      padding: 10px;
-      background: #f3f4f6;
-      color: #7E858B;
-      border: 1.5px dashed #d1d5db;
-      border-radius: 9px;
-      font-size: 0.88rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all .2s;
+      display: none; width: 100%; margin-top: 10px; padding: 10px;
+      background: #f3f4f6; color: #7E858B;
+      border: 1.5px dashed #d1d5db; border-radius: 9px;
+      font-size: 0.88rem; font-weight: 600; cursor: pointer; transition: all .2s;
     }
     #showMoreBtn:hover { background: #e5e7eb; color: #374151; }
 
-    .no-results {
-      text-align: center; padding: 28px 0;
-      color: #7E858B; font-size: 0.95rem;
-    }
+    .no-results { text-align: center; padding: 28px 0; color: #7E858B; font-size: 0.95rem; }
 
     .err {
       background: #fef2f2; border: 1.5px solid #fca5a5;
@@ -381,12 +275,7 @@
       margin-bottom: 16px; display: none;
     }
 
-    .footer {
-      margin-top: 32px;
-      font-size: 0.75rem;
-      color: #7E858B;
-      text-align: center;
-    }
+    .footer { margin-top: 32px; font-size: 0.75rem; color: #7E858B; text-align: center; }
     .footer span { color: #73B843; font-weight: 600; }
   </style>
 </head>
@@ -395,11 +284,8 @@
   <nav class="navbar">
     <div class="navbar-left">
       <a class="nee-logo" href="#">
-        <img
-          src="logo.png"
-          alt="NextEra Energy"
-          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-        />
+        <img src="logo.png" alt="NextEra Energy"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"/>
         <div class="fallback" style="display:none; flex-direction:column; line-height:1.1;">
           <span class="nextera">NextEra</span>
           <span class="energy">Energy</span>
@@ -431,6 +317,15 @@
       <span id="loadingMsg">Loading room data…</span>
     </div>
 
+    <!-- Recently Searched -->
+    <div id="recentSection">
+      <div class="recent-label">
+        <span>🕐 Recently Searched</span>
+        <button class="recent-clear" onclick="clearRecent()">Clear history</button>
+      </div>
+      <div class="recent-list" id="recentList"></div>
+    </div>
+
     <div class="form-group">
       <label for="selProperty">Property / Campus</label>
       <select id="selProperty" disabled>
@@ -457,6 +352,21 @@
     </div>
 
     <div class="form-group">
+      <label>Meeting Duration
+        <span style="font-weight:400;text-transform:none;font-size:.8rem;color:#7E858B">
+          (pre-fills your Outlook invite)
+        </span>
+      </label>
+      <div class="duration-chips" id="durationChips">
+        <div class="dur-chip" data-minutes="30">30 min</div>
+        <div class="dur-chip active" data-minutes="60">1 hr</div>
+        <div class="dur-chip" data-minutes="90">1.5 hr</div>
+        <div class="dur-chip" data-minutes="120">2 hr</div>
+        <div class="dur-chip" data-minutes="180">3 hr</div>
+      </div>
+    </div>
+
+    <div class="form-group">
       <label>Space Type
         <span style="font-weight:400;text-transform:none;font-size:.8rem;color:#7E858B">
           (leave all off = show all)
@@ -468,28 +378,16 @@
     <div class="form-group">
       <label>Required Amenities</label>
       <div class="chips">
-        <label class="chip" id="chipCatering">
-          <input type="checkbox" id="filterCatering"/>🍽 Catering
-        </label>
-        <label class="chip" id="chipNetwork">
-          <input type="checkbox" id="filterNetwork"/>🔌 Network
-        </label>
-        <label class="chip" id="chipPhone">
-          <input type="checkbox" id="filterPhone"/>📞 Tel. Conference
-        </label>
-        <label class="chip" id="chipPublic">
-          <input type="checkbox" id="filterPublic"/>🌐 Public Only
-        </label>
+        <label class="chip" id="chipCatering"><input type="checkbox" id="filterCatering"/>🍽 Catering</label>
+        <label class="chip" id="chipNetwork"><input type="checkbox" id="filterNetwork"/>🔌 Network</label>
+        <label class="chip" id="chipPhone"><input type="checkbox" id="filterPhone"/>📞 Tel. Conference</label>
+        <label class="chip" id="chipPublic"><input type="checkbox" id="filterPublic"/>🌐 Public Only</label>
       </div>
     </div>
 
     <div class="btn-row">
-      <button class="btn" id="searchBtn" disabled>
-        🔍 Find Best Rooms
-      </button>
-      <button class="btn-reset" id="resetBtn" onclick="resetAll()">
-        ✕ Reset
-      </button>
+      <button class="btn" id="searchBtn" disabled>🔍 Find Best Rooms</button>
+      <button class="btn-reset" id="resetBtn" onclick="resetAll()">✕ Reset</button>
     </div>
 
     <hr class="divider"/>
@@ -507,20 +405,167 @@
   </div>
 
 <script>
-const EXCEL_FILE = "rooms.xlsx";
-const PAGE_SIZE  = 5;
+const EXCEL_FILE    = "rooms.xlsx";
+const PAGE_SIZE     = 5;
+const RECENT_KEY    = "nee_room_recent";
+const RECENT_MAX    = 5;
+
 let ROOMS        = [];
 let currentPool  = [];
 let visibleCount = PAGE_SIZE;
+let selectedDuration = 60;
 
-document.addEventListener("keydown", e => {
-  if (e.key === "Enter" && !document.getElementById("searchBtn").disabled) {
-    findRooms();
-  }
+// ── Duration chips ──
+document.getElementById("durationChips").addEventListener("click", e => {
+  const chip = e.target.closest(".dur-chip");
+  if (!chip) return;
+  document.querySelectorAll(".dur-chip").forEach(c => c.classList.remove("active"));
+  chip.classList.add("active");
+  selectedDuration = parseInt(chip.dataset.minutes, 10);
 });
 
+// ── Nearest upcoming half-hour ──
+function nearestHalfHour() {
+  const now = new Date();
+  const ms  = 30 * 60 * 1000;
+  return new Date(Math.ceil(now.getTime() / ms) * ms);
+}
+
+function formatOutlookDate(date) {
+  const pad = n => String(n).padStart(2, "0");
+  return `${date.getFullYear()}-${pad(date.getMonth()+1)}-${pad(date.getDate())}` +
+         `T${pad(date.getHours())}:${pad(date.getMinutes())}:00`;
+}
+
+function buildCalendarLink(r) {
+  const start   = nearestHalfHour();
+  const end     = new Date(start.getTime() + selectedDuration * 60 * 1000);
+  const subject = encodeURIComponent(`Conference Room Booking – Room ${r.room}`);
+  const body    = encodeURIComponent(
+    `Room: ${r.room}\r\nBuilding: ${r.building}\r\nFloor: ${r.floor}\r\n` +
+    `Capacity: ${r.capacity}\r\nProperty: ${r.property}`
+  );
+  const startdt = encodeURIComponent(formatOutlookDate(start));
+  const enddt   = encodeURIComponent(formatOutlookDate(end));
+  return `https://outlook.office.com/calendar/action/compose` +
+         `?subject=${subject}&body=${body}&startdt=${startdt}&enddt=${enddt}`;
+}
+
+function bookLabel() {
+  const start = nearestHalfHour();
+  const end   = new Date(start.getTime() + selectedDuration * 60 * 1000);
+  const fmt   = d => d.toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
+  return `📅 Book It · ${fmt(start)} – ${fmt(end)}`;
+}
+
+// ── Recently Searched ──
+function getRecent() {
+  try { return JSON.parse(localStorage.getItem(RECENT_KEY)) || []; }
+  catch { return []; }
+}
+
+function saveRecent(entry) {
+  let list = getRecent();
+  // Remove duplicate if same property+building+people combo
+  list = list.filter(r =>
+    !(r.property === entry.property &&
+      r.building === entry.building &&
+      r.people   === entry.people)
+  );
+  list.unshift(entry);
+  if (list.length > RECENT_MAX) list = list.slice(0, RECENT_MAX);
+  localStorage.setItem(RECENT_KEY, JSON.stringify(list));
+  renderRecent();
+}
+
+function renderRecent() {
+  const list    = getRecent();
+  const section = document.getElementById("recentSection");
+  const ul      = document.getElementById("recentList");
+
+  if (list.length === 0) { section.style.display = "none"; return; }
+  section.style.display = "block";
+  ul.innerHTML = "";
+
+  list.forEach((entry, idx) => {
+    const div = document.createElement("div");
+    div.className = "recent-item";
+    div.title = "Click to restore this search";
+
+    const parts = [entry.property];
+    if (entry.building) parts.push(entry.building);
+    const label = parts.join(" · ");
+    const meta  = `${entry.people} ${entry.people === 1 ? "person" : "people"}` +
+                  (entry.myRoom ? ` · desk ${entry.myRoom}` : "") +
+                  (entry.duration ? ` · ${entry.duration}` : "");
+
+    div.innerHTML = `
+      <div>
+        <div class="recent-item-text">${label}</div>
+        <div class="recent-item-meta">${meta}</div>
+      </div>
+      <span class="recent-item-restore">↩ Restore</span>
+    `;
+    div.addEventListener("click", () => restoreSearch(entry));
+    ul.appendChild(div);
+  });
+}
+
+function restoreSearch(entry) {
+  // Property
+  const propSel = document.getElementById("selProperty");
+  propSel.value = entry.property;
+  propSel.dispatchEvent(new Event("change")); // triggers building dropdown population
+
+  // Building — set after a tick so the dropdown has populated
+  setTimeout(() => {
+    if (entry.building) {
+      document.getElementById("selBuilding").value = entry.building;
+    }
+  }, 50);
+
+  document.getElementById("myRoom").value  = entry.myRoom  || "";
+  document.getElementById("people").value  = entry.people  || "";
+
+  // Duration
+  const durMins = entry.durationMins || 60;
+  selectedDuration = durMins;
+  document.querySelectorAll(".dur-chip").forEach(c => {
+    c.classList.toggle("active", parseInt(c.dataset.minutes, 10) === durMins);
+  });
+
+  // Amenity chips — clear then restore
+  document.getElementById("filterCatering").checked = !!entry.catering;
+  document.getElementById("filterNetwork").checked  = !!entry.network;
+  document.getElementById("filterPhone").checked    = !!entry.phone;
+  document.getElementById("filterPublic").checked   = !!entry.public;
+  ["chipCatering","chipNetwork","chipPhone","chipPublic"].forEach(id => {
+    const lbl = document.getElementById(id);
+    lbl.classList.toggle("active", lbl.querySelector("input").checked);
+  });
+
+  // Space type chips
+  const activeTypes = entry.types || [];
+  document.querySelectorAll("#typeChips .chip input").forEach(cb => {
+    cb.checked = activeTypes.includes(cb.value);
+    cb.closest(".chip").classList.toggle("active", cb.checked);
+  });
+}
+
+function clearRecent() {
+  localStorage.removeItem(RECENT_KEY);
+  renderRecent();
+}
+
+// ── Enter key ──
+document.addEventListener("keydown", e => {
+  if (e.key === "Enter" && !document.getElementById("searchBtn").disabled) findRooms();
+});
+
+// ── Load Excel ──
 window.addEventListener("DOMContentLoaded", () => {
   showLoading("Loading room data…");
+  renderRecent();
 
   fetch(EXCEL_FILE)
     .then(res => {
@@ -558,16 +603,12 @@ window.addEventListener("DOMContentLoaded", () => {
                      .replace(/\n/g, " ")
                      .slice(0, 220),
       }))
-      .filter(r =>
-        r.property &&
-        r.capacity > 0 &&
-        r.type.toLowerCase() !== "travel office"
-      );
+      .filter(r => r.property && r.capacity > 0 && r.type.toLowerCase() !== "travel office");
 
       hideLoading();
       buildPropertyDropdown();
       setupChips();
-      document.getElementById("searchBtn").disabled = false;
+      document.getElementById("searchBtn").disabled  = false;
       document.getElementById("selProperty").disabled = false;
       showLoading(`✅ ${ROOMS.length} rooms loaded`, false);
       setTimeout(hideLoading, 2500);
@@ -584,9 +625,7 @@ function showLoading(msg, spinner = true) {
   bar.querySelector(".spinner").style.display = spinner ? "block" : "none";
   document.getElementById("loadingMsg").textContent = msg;
 }
-function hideLoading() {
-  document.getElementById("loadingBar").style.display = "none";
-}
+function hideLoading() { document.getElementById("loadingBar").style.display = "none"; }
 function showError(msg) {
   hideLoading();
   const el = document.getElementById("errBanner");
@@ -595,7 +634,7 @@ function showError(msg) {
 }
 
 function buildPropertyDropdown() {
-  const sel = document.getElementById("selProperty");
+  const sel   = document.getElementById("selProperty");
   const props = [...new Set(ROOMS.map(r => r.property))].sort();
   sel.innerHTML = '<option value="">— Select a property —</option>';
   props.forEach(p => {
@@ -626,7 +665,7 @@ document.getElementById("selProperty").addEventListener("change", function () {
 });
 
 function setupChips() {
-  const types = [...new Set(ROOMS.map(r => r.type))].filter(Boolean).sort();
+  const types     = [...new Set(ROOMS.map(r => r.type))].filter(Boolean).sort();
   const container = document.getElementById("typeChips");
   container.innerHTML = "";
   types.forEach(t => {
@@ -650,15 +689,6 @@ function roomNum(val) {
   return m ? parseInt(m[0], 10) : null;
 }
 
-function buildCalendarLink(r) {
-  const subject = encodeURIComponent(`Conference Room Booking – Room ${r.room}`);
-  const body    = encodeURIComponent(
-    `Room: ${r.room}\r\nBuilding: ${r.building}\r\nFloor: ${r.floor}\r\n` +
-    `Capacity: ${r.capacity}\r\nProperty: ${r.property}`
-  );
-  return `https://outlook.office.com/calendar/action/compose?subject=${subject}&body=${body}`;
-}
-
 function resetAll() {
   document.getElementById("selProperty").value = "";
   const buildSel = document.getElementById("selBuilding");
@@ -666,6 +696,11 @@ function resetAll() {
   buildSel.disabled = true;
   document.getElementById("myRoom").value = "";
   document.getElementById("people").value = "";
+
+  document.querySelectorAll(".dur-chip").forEach(c => {
+    c.classList.toggle("active", c.dataset.minutes === "60");
+  });
+  selectedDuration = 60;
 
   document.querySelectorAll(".chip input[type='checkbox']").forEach(cb => {
     cb.checked = false;
@@ -680,24 +715,23 @@ function resetAll() {
 }
 
 function renderResults(pool, upTo) {
-  const list   = document.getElementById("results");
+  const list = document.getElementById("results");
   list.innerHTML = "";
-  const people = toInt(document.getElementById("people").value);
 
   pool.slice(0, upTo).forEach((r, i) => {
-    let whyBest = "";
-    if (i === 0) {
-      whyBest = `fits ${r.capacity} people (${r.excess >= 0 ? "+" : ""}${r.excess} over your headcount)`;
-    }
+    const whyBest = i === 0
+      ? `fits ${r.capacity} people (${r.excess >= 0 ? "+" : ""}${r.excess} over your headcount)`
+      : "";
 
     const amenities = [
-      r.catering.toLowerCase() === "yes" ? `<span class="badge catering">🍽 Catering</span>` : "",
-      r.network.toLowerCase()  === "yes" ? `<span class="badge network">🔌 Network</span>`   : "",
-      r.phone.toLowerCase()    === "yes" ? `<span class="badge phone">📞 Tel. Conf</span>`   : "",
-      r.public.toLowerCase()   === "public" ? `<span class="badge public">🌐 Public</span>`  : "",
+      r.catering.toLowerCase() === "yes"    ? `<span class="badge catering">🍽 Catering</span>` : "",
+      r.network.toLowerCase()  === "yes"    ? `<span class="badge network">🔌 Network</span>`   : "",
+      r.phone.toLowerCase()    === "yes"    ? `<span class="badge phone">📞 Tel. Conf</span>`   : "",
+      r.public.toLowerCase()   === "public" ? `<span class="badge public">🌐 Public</span>`     : "",
     ].join("");
 
     const calLink = buildCalendarLink(r);
+    const btnText = bookLabel();
 
     const li = document.createElement("li");
     if (i === 0) li.className = "best";
@@ -714,17 +748,16 @@ function renderResults(pool, upTo) {
         </span>
       </div>
       <div class="badges">
-        <span class="badge cap">👥 ${r.capacity} seats
-          ${r.emergency > 0 ? ` (${r.emergency} emerg.)` : ""}
-        </span>
+        <span class="badge cap">👥 ${r.capacity} seats${r.emergency > 0 ? ` (${r.emergency} emerg.)` : ""}</span>
         <span class="badge type">${r.type}</span>
         ${amenities}
       </div>
       ${r.notes ? `<div class="result-notes">📝 ${r.notes}</div>` : ""}
       <div class="result-actions">
         <a href="${calLink}" target="_blank" rel="noopener noreferrer">
-          <button class="btn-book" type="button">📅 Book It</button>
+          <button class="btn-book" type="button">${btnText}</button>
         </a>
+        <span class="book-hint">Opens in Outlook</span>
       </div>
     `;
     list.appendChild(li);
@@ -734,8 +767,8 @@ function renderResults(pool, upTo) {
 function showMore() {
   visibleCount += PAGE_SIZE;
   renderResults(currentPool, visibleCount);
-  const showMoreBtn = document.getElementById("showMoreBtn");
-  showMoreBtn.style.display = visibleCount < currentPool.length ? "block" : "none";
+  document.getElementById("showMoreBtn").style.display =
+    visibleCount < currentPool.length ? "block" : "none";
 }
 
 function findRooms() {
@@ -757,6 +790,22 @@ function findRooms() {
   const needPublic   = document.getElementById("filterPublic").checked;
   const myNum        = roomNum(myRoom);
 
+  // ── Save to recent ──
+  const durLabel = document.querySelector(".dur-chip.active")?.textContent || "1 hr";
+  saveRecent({
+    property,
+    building,
+    myRoom,
+    people,
+    durationMins: selectedDuration,
+    duration: durLabel,
+    types:    activeTypes,
+    catering: needCatering,
+    network:  needNetwork,
+    phone:    needPhone,
+    public:   needPublic,
+  });
+
   currentPool = ROOMS
     .filter(r => r.property === property)
     .filter(r => !building || r.building === building)
@@ -769,8 +818,7 @@ function findRooms() {
     .map(r => ({
       ...r,
       dist:   (myNum !== null && roomNum(r.room) !== null)
-                ? Math.abs(roomNum(r.room) - myNum)
-                : Infinity,
+                ? Math.abs(roomNum(r.room) - myNum) : Infinity,
       excess: r.capacity - people
     }))
     .sort((a, b) =>
@@ -783,8 +831,7 @@ function findRooms() {
 
   if (currentPool.length === 0) {
     list.innerHTML = `<div class="no-results">
-      😔 No rooms match your criteria.<br/>
-      Try adjusting your filters or headcount.
+      😔 No rooms match your criteria.<br/>Try adjusting your filters or headcount.
     </div>`;
     document.getElementById("showMoreBtn").style.display = "none";
     return;
