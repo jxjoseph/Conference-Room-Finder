@@ -328,32 +328,30 @@
       flex-wrap: wrap;
     }
 
-    .btn-copy, .btn-book {
-      padding: 5px 13px;
-      border-radius: 6px;
-      font-size: 0.78rem;
+    /* Book It button — prominent green */
+    .btn-book {
+      padding: 8px 20px;
+      border-radius: 8px;
+      font-size: 0.88rem;
       font-weight: 700;
       cursor: pointer;
       border: none;
-      transition: all .15s;
+      transition: all .18s;
       text-decoration: none;
       display: inline-flex;
       align-items: center;
-      gap: 4px;
+      gap: 6px;
+      background: #73B843;
+      color: #fff;
+      box-shadow: 0 2px 8px rgba(115,184,67,0.35);
+      letter-spacing: .02em;
     }
-
-    .btn-copy {
-      background: #e0f3fb;
-      color: #005a80;
+    .btn-book:hover {
+      background: #5a9433;
+      box-shadow: 0 4px 14px rgba(115,184,67,0.45);
+      transform: translateY(-1px);
     }
-    .btn-copy:hover { background: #008AC0; color: #fff; }
-    .btn-copy.copied { background: #73B843; color: #fff; }
-
-    .btn-book {
-      background: #eef7e8;
-      color: #3a6e1f;
-    }
-    .btn-book:hover { background: #73B843; color: #fff; }
+    .btn-book:active { transform: scale(.97); }
 
     #showMoreBtn {
       display: none;
@@ -515,7 +513,6 @@ let ROOMS        = [];
 let currentPool  = [];
 let visibleCount = PAGE_SIZE;
 
-// ── Enter key triggers search ──
 document.addEventListener("keydown", e => {
   if (e.key === "Enter" && !document.getElementById("searchBtn").disabled) {
     findRooms();
@@ -653,18 +650,15 @@ function roomNum(val) {
   return m ? parseInt(m[0], 10) : null;
 }
 
-// ── Build Outlook Web calendar "new event" link ──
 function buildCalendarLink(r) {
   const subject = encodeURIComponent(`Conference Room Booking – Room ${r.room}`);
   const body    = encodeURIComponent(
     `Room: ${r.room}\r\nBuilding: ${r.building}\r\nFloor: ${r.floor}\r\n` +
     `Capacity: ${r.capacity}\r\nProperty: ${r.property}`
   );
-  // Opens Outlook Web App calendar new-event compose view
   return `https://outlook.office.com/calendar/action/compose?subject=${subject}&body=${body}`;
 }
 
-// ── Reset ──
 function resetAll() {
   document.getElementById("selProperty").value = "";
   const buildSel = document.getElementById("selBuilding");
@@ -685,22 +679,15 @@ function resetAll() {
   visibleCount = PAGE_SIZE;
 }
 
-// ── Render results ──
 function renderResults(pool, upTo) {
   const list   = document.getElementById("results");
   list.innerHTML = "";
   const people = toInt(document.getElementById("people").value);
-  const myNum  = roomNum(document.getElementById("myRoom").value.trim());
 
   pool.slice(0, upTo).forEach((r, i) => {
-    const hasDesk = myNum !== null && roomNum(r.room) !== null;
-
     let whyBest = "";
     if (i === 0) {
-      const parts = [];
-      if (hasDesk) parts.push(`${r.dist} room${r.dist !== 1 ? "s" : ""} away from your desk`);
-      parts.push(`fits ${r.capacity} people (${r.excess >= 0 ? "+" : ""}${r.excess} over your headcount)`);
-      whyBest = parts.join(" · ");
+      whyBest = `fits ${r.capacity} people (${r.excess >= 0 ? "+" : ""}${r.excess} over your headcount)`;
     }
 
     const amenities = [
@@ -735,7 +722,6 @@ function renderResults(pool, upTo) {
       </div>
       ${r.notes ? `<div class="result-notes">📝 ${r.notes}</div>` : ""}
       <div class="result-actions">
-        <button class="btn-copy" onclick="copyRoom(this, '${r.room}')">📋 Copy Room #</button>
         <a href="${calLink}" target="_blank" rel="noopener noreferrer">
           <button class="btn-book" type="button">📅 Book It</button>
         </a>
@@ -745,7 +731,6 @@ function renderResults(pool, upTo) {
   });
 }
 
-// ── Show more ──
 function showMore() {
   visibleCount += PAGE_SIZE;
   renderResults(currentPool, visibleCount);
@@ -753,19 +738,6 @@ function showMore() {
   showMoreBtn.style.display = visibleCount < currentPool.length ? "block" : "none";
 }
 
-// ── Copy room number ──
-function copyRoom(btn, room) {
-  navigator.clipboard.writeText(room).then(() => {
-    btn.textContent = "✓ Copied!";
-    btn.classList.add("copied");
-    setTimeout(() => {
-      btn.textContent = "📋 Copy Room #";
-      btn.classList.remove("copied");
-    }, 1800);
-  });
-}
-
-// ── Main search ──
 function findRooms() {
   const property = document.getElementById("selProperty").value;
   const building = document.getElementById("selBuilding").value;
